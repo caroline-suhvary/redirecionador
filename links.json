@@ -100,5 +100,11 @@
     "title": "Meu WhatsApp",
     "description": "Link do meu número de whatsapp (vivo).",
     "imageUrl": "/images/whatsapp-logo.png"
+  },
+  "anotador": {
+    "targetUrl": "https://anotador-mu.vercel.app",
+    "title": "Bloco de Notas & tranferência de Arquivos.",
+    "description": "Anotador - site de blocos de notas e tranferência de arquivos entre dispositivos. ",
+    "imageUrl": "/images/anotador-logo-512.png"
   }
 }
